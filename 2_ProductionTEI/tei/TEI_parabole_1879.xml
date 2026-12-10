@@ -134,6 +134,8 @@
         </language>
         <language ident="norm-1245">
           <idno type="langue">norm1245</idno>
+          <idno type="script">latn</idno>
+          <name>Normand</name>
         </language>
         <language ident="viva-1235">
           <idno type="langue">viva1235</idno>
