@@ -960,7 +960,7 @@
           <place xml:id="place_9" corresp="#wall-1255">
             <settlement>
               <name>Neufchateau</name>
-              <idno type="geonames">2990682</idno>
+              <idno type="geonames">2790286</idno>
             </settlement>
             <region>
               <name>Wallonie</name>
@@ -1097,7 +1097,7 @@
             <region><name>Charente</name><idno type="geonames">3026646</idno></region>
           </place>
           <place xml:id="place_23" corresp="#poit-1241 #limo-1246 #gasc-1240">
-            <settlement><name>La Valette</name><idno type="geonames">3005839</idno></settlement>
+            <settlement><name>La Valette</name><idno type="geonames">2968866</idno></settlement>
             <region><name>Charente</name><idno type="geonames">3026646</idno></region>
           </place>
           <place xml:id="place_24" corresp="#poit-1241">
@@ -1443,8 +1443,8 @@
             <region><name>Vaucluse</name><idno type="geonames">2970554</idno></region>
           </place>
           <place xml:id="place_84" corresp="poit-1241">
-            <settlement><name>Saint-Maxent</name><idno type="geonames">2978645</idno></settlement>
-            <region><name>Sarthe</name><idno type="geonames">2975926</idno></region>
+            <settlement><name>Saint-Maxent</name><idno type="geonames">2978643</idno></settlement>
+            <region><name>Deux-Sèvres</name><idno type="geonames">3021501</idno></region>
           </place>
           <place xml:id="place_85" corresp="norm-1245">
             <region><name>Normandie</name><idno type="geonames">2990109</idno></region>
