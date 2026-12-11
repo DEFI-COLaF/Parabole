@@ -134,6 +134,8 @@
         </language>
         <language ident="norm-1245">
           <idno type="langue">norm1245</idno>
+          <idno type="script">latn</idno>
+          <name>Normand</name>
         </language>
         <language ident="viva-1235">
           <idno type="langue">viva1235</idno>
@@ -960,7 +962,7 @@
           <place xml:id="place_9" corresp="#wall-1255">
             <settlement>
               <name>Neufchateau</name>
-              <idno type="geonames">2990682</idno>
+              <idno type="geonames">2790286</idno>
             </settlement>
             <region>
               <name>Wallonie</name>
@@ -1097,7 +1099,7 @@
             <region><name>Charente</name><idno type="geonames">3026646</idno></region>
           </place>
           <place xml:id="place_23" corresp="#poit-1241 #limo-1246 #gasc-1240">
-            <settlement><name>La Valette</name><idno type="geonames">3005839</idno></settlement>
+            <settlement><name>La Valette</name><idno type="geonames">2968866</idno></settlement>
             <region><name>Charente</name><idno type="geonames">3026646</idno></region>
           </place>
           <place xml:id="place_24" corresp="#poit-1241">
@@ -1443,8 +1445,8 @@
             <region><name>Vaucluse</name><idno type="geonames">2970554</idno></region>
           </place>
           <place xml:id="place_84" corresp="poit-1241">
-            <settlement><name>Saint-Maxent</name><idno type="geonames">2978645</idno></settlement>
-            <region><name>Sarthe</name><idno type="geonames">2975926</idno></region>
+            <settlement><name>Saint-Maxent</name><idno type="geonames">2978643</idno></settlement>
+            <region><name>Deux-Sèvres</name><idno type="geonames">3021501</idno></region>
           </place>
           <place xml:id="place_85" corresp="norm-1245">
             <region><name>Normandie</name><idno type="geonames">2990109</idno></region>
@@ -4619,7 +4621,7 @@
               facs="https://gallica.bnf.fr/ark:/12148/bd6t5334045p/f102"/><fw type="numbering">— 92
               —</fw></p>
         </div>
-        <div xml:id="lang-1390-52" type="parabole" n="52" xml:lang="lang-1309" corresp="#place_47">
+        <div xml:id="lang-1309-52" type="parabole" n="52" xml:lang="lang-1309" corresp="#place_47">
           <head xml:lang="stan-1290"><lb/>Traduction de la Parabole de l’Enfant Prodigue en patois
             d’Agde, <lb/>département de l’Hérault. (M. I.)</head>
           <p n="11"><lb/><num>11.</num>Un homme abio dons effans.</p>
@@ -6375,7 +6377,7 @@
             rèdzoï, dû que ton frâre que li’ irè moî li’ èrèschus<lb break="no"/>chitâ, que li’ îrè
             perdu et li è retrova.</p>
         </div>
-        <div type="parabole" xml:id="poit-1241-82" n="82" corresp="#place_83" xml:lang="poit-1241">
+        <div type="parabole" xml:id="poit-1241-82" n="82" corresp="#place_84" xml:lang="poit-1241">
           <head><lb/>Parabole de l’Enfant Prodigue, toute en béa lingage povtein dau <lb/>zévirons
             de Sen-Moixent, compousée pr’in Reboutrou.</head>
           <p n="11"><lb/><num>11.</num>Oll' y avait in’ fet, in’ houme qui avait deux faill.</p>
